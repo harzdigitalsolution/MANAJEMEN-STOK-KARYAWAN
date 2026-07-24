@@ -1,0 +1,73 @@
+==========================================================
+STOK PABRIK (KARYAWAN) — HARZCORP · PAKET PWA
+Panduan Instalasi (Laptop, HP & Tablet)
+==========================================================
+
+Paket ini membuat aplikasi bisa DI-INSTALL seperti aplikasi
+biasa: punya ikon sendiri, terbuka full-screen tanpa address
+bar, dan tetap jalan saat OFFLINE.
+
+ISI PAKET:
+  index.html            -> aplikasi utama
+  manifest.webmanifest  -> identitas aplikasi (nama, ikon, warna)
+  sw.js                 -> service worker (mode offline)
+  icons/                -> ikon aplikasi berbagai ukuran
+  PANDUAN-INSTALL.txt   -> file ini
+
+----------------------------------------------------------
+PENTING SEBELUM MULAI
+----------------------------------------------------------
+PWA hanya bisa di-install jika dibuka lewat ALAMAT WEB
+(https:// atau localhost). Membuka index.html dengan klik
+dua kali (file://) tetap berfungsi sebagai aplikasi biasa,
+tapi tombol "Install" tidak akan muncul.
+
+----------------------------------------------------------
+LANGKAH 1 — ONLINE-KAN FOLDER INI (pilih salah satu)
+----------------------------------------------------------
+A. NETLIFY DROP (paling mudah, gratis, tanpa coding)
+   1. Buka https://app.netlify.com/drop
+   2. Tarik & lepas SELURUH ISI folder pwa ini ke halaman itu
+   3. Dapat alamat https://nama-acak.netlify.app -> selesai!
+
+B. GITHUB PAGES (gratis)
+   1. Buat repository baru, upload seluruh isi folder ini
+   2. Settings -> Pages -> pilih branch utama -> Save
+   3. Akses lewat https://username.github.io/nama-repo/
+
+C. LOKAL DI LAPTOP (untuk dicoba sendiri)
+   1. Buka terminal/CMD di folder ini
+   2. Jalankan:  python -m http.server 8080
+   3. Buka http://localhost:8080 di Chrome/Edge
+
+----------------------------------------------------------
+LANGKAH 2 — INSTALL DI PERANGKAT
+----------------------------------------------------------
+LAPTOP/PC (Chrome / Edge):
+   Buka alamat webnya -> klik ikon INSTALL di ujung kanan
+   address bar (layar+panah) -> Install.
+   Aplikasi muncul di Start Menu / Launchpad.
+
+ANDROID (Chrome):
+   Buka alamat webnya -> menu titik tiga (⋮) ->
+   "Tambahkan ke layar utama" / "Install app" -> Install.
+
+IPHONE / IPAD (Safari):
+   Buka alamat webnya -> tombol Bagikan (kotak+panah) ->
+   "Tambahkan ke Layar Utama" (Add to Home Screen) -> Tambah.
+
+----------------------------------------------------------
+CATATAN
+----------------------------------------------------------
+- Setelah dibuka pertama kali, aplikasi otomatis tersimpan
+  di cache dan bisa dipakai OFFLINE.
+- Data (karyawan, gaji, riwayat) tersimpan di penyimpanan
+  browser MASING-MASING PERANGKAT — tidak sinkron antar
+  perangkat. Gunakan fitur Backup/Restore di Pengaturan
+  untuk memindahkan data.
+- Jika Anda memperbarui index.html versi baru, upload ulang
+  dan ganti nama CACHE di sw.js (misal ...-v2) agar semua
+  pengguna mendapat versi terbaru.
+
+Produk digital oleh HARZCORP · harzdigitalsolution@gmail.com
+==========================================================

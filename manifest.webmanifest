@@ -1,0 +1,32 @@
+{
+  "name": "Stok Pabrik — Aplikasi Karyawan · HARZCORP",
+  "short_name": "Stok Karyawan",
+  "description": "Pos pencatat stok untuk karyawan: muat file barang dari Manajemen, catat barang masuk/keluar, setor satu tombol. Berpasangan dengan Aplikasi Stok Manajemen. Produk digital oleh HARZCORP.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f2ee",
+  "theme_color": "#1c1917",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
